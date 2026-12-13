@@ -1,0 +1,171 @@
+body
+{
+	font-family: Arial;
+	margin: 0;
+}
+
+header
+{
+	margin-bottom: 0;
+}
+
+.tabs 
+{
+	border-collapse: separate;
+	border-spacing: 3px 0;
+	margin-bottom: 0;
+}
+
+.tabs td
+{
+	padding: 10px 18px;
+	border-radius: 12px 12px 0 0;
+	text-align: center;
+}
+
+.tabs td:nth-child(1)
+{
+	background-color: lightpink;
+}
+
+.tabs td:nth-child(2)
+{
+	background-color: lightyellow;
+}
+
+.tabs td:nth-child(3)
+{
+	background-color: paleturquoise;
+}
+
+.tabs td:nth-child(4)
+{
+	background-color: skyblue;
+}
+
+.tabs td:nth-child(5)
+{
+	background-color: plum;
+}
+
+.tabs a
+{
+	text-decoration: none;
+	color: #59434e;
+	font-size: 13px;
+	font-weight: bold;
+}
+
+h1
+{
+	background-color: lightyellow;
+	color: rosybrown ;
+	text-align: center;
+	padding: 30px;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+p
+{
+	color: ;
+	text-align: ;
+
+}
+
+.about-intro
+{
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.about-intro td
+{
+	background-color: #fff5e8;
+	padding: 20px;
+}
+
+.background-title
+{
+    background-color: lightyellow;
+    color: #a66b7b;
+    text-align: center;
+    padding: 15px;
+}
+
+.background
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.background td
+{
+    background-color: #fff5e8;
+    padding: 20px;
+}
+
+.hobbies-title
+{
+    background-color: lightyellow;
+    color: #a66b7b;
+    text-align: center;
+    padding: 15px;
+}
+
+.hobbies
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hobbies td
+{
+    background-color: #fff5e8;
+    padding: 20px;
+    text-align: center;
+    width: 33.3%;
+}
+
+.favourite-title
+{
+    background-color: lightyellow;
+    color: #a66b7b;
+    text-align: center;
+    padding: 15px;
+}
+
+.favourite
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.favourite td
+{
+    background-color: #fff5e8;
+    padding: 20px;
+    text-align: center;
+    width: 25%;
+}
+
+.decoration
+{
+	width: 100%;
+	border-collapse: collapse;
+	background-color: lightyellow;
+}
+
+.decoration td
+{
+	text-align: center;
+	padding: 15px;
+	color: rosybrown;
+	font-size: 20px;
+}
+
+.tabs td:hover 
+{
+    opacity: 0.7;
+    cursor: pointer;
+}

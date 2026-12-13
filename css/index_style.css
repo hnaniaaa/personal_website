@@ -1,0 +1,134 @@
+body
+{
+	font-family: Arial;
+	margin: 0;
+}
+
+header
+{
+	margin-bottom: 0;
+}
+
+.tabs 
+{
+	border-collapse: separate;
+	border-spacing: 3px 0;
+	margin-bottom: 0;
+}
+
+.tabs td
+{
+	padding: 10px 18px;
+	border-radius: 12px 12px 0 0;
+	text-align: center;
+}
+
+.tabs td:nth-child(1)
+{
+	background-color: lightpink;
+}
+
+.tabs td:nth-child(2)
+{
+	background-color: lightyellow;
+}
+
+.tabs td:nth-child(3)
+{
+	background-color: paleturquoise;
+}
+
+.tabs td:nth-child(4)
+{
+	background-color: skyblue;
+}
+
+.tabs td:nth-child(5)
+{
+	background-color: plum;
+}
+
+.tabs a
+{
+	text-decoration: none;
+	color: #59434e;
+	font-size: 13px;
+	font-weight: bold;
+}
+
+h1
+{
+	background-color: lightpink;
+	color: rosybrown ;
+	text-align: center;
+	padding: 30px;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+p
+{
+	color: ;
+	text-align: ;
+
+}
+
+.intro
+{
+	width: 100%;
+	border-collapse: collapse;
+	border-spacing: 0;
+	margin-top: 0;
+}
+
+.intro td
+{
+	padding: 20px;
+	vertical-align: middle;
+}
+
+.intro-text
+{
+	background-color: #fff5e8;
+	width: 70%;
+}
+
+.intro-photo
+{
+	background-color: #fff0f5;
+	text-align: center;
+	border: 5px solid white;
+}
+
+.about
+{
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.about td
+{
+	background-color: #fff5e8;
+	padding: 20px;
+}
+
+.decoration
+{
+	width: 100%;
+	border-collapse: collapse;
+	background-color: lightpink;
+}
+
+.decoration td
+{
+	text-align: center;
+	padding: 15px;
+	color: rosybrown;
+	font-size: 20px;
+}
+
+.tabs td:hover 
+{
+    opacity: 0.7;
+    cursor: pointer;
+}

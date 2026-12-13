@@ -1,0 +1,116 @@
+body
+{
+	font-family: Arial;
+	margin: 0;
+}
+
+header
+{
+	margin-bottom: 0;
+}
+
+.tabs 
+{
+	border-collapse: separate;
+	border-spacing: 3px 0;
+	margin-bottom: 0;
+}
+
+.tabs td
+{
+	padding: 10px 18px;
+	border-radius: 12px 12px 0 0;
+	text-align: center;
+}
+
+.tabs td:nth-child(1)
+{
+	background-color: lightpink;
+}
+
+.tabs td:nth-child(2)
+{
+	background-color: lightyellow;
+}
+
+.tabs td:nth-child(3)
+{
+	background-color: paleturquoise;
+}
+
+.tabs td:nth-child(4)
+{
+	background-color: skyblue;
+}
+
+.tabs td:nth-child(5)
+{
+	background-color: plum;
+}
+
+.tabs a
+{
+	text-decoration: none;
+	color: #59434e;
+	font-size: 13px;
+	font-weight: bold;
+}
+
+h1 
+{
+    background-color: skyblue;
+    color: rosybrown;
+    text-align: center;
+    padding: 30px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.gallery-title 
+{
+    background-color: skyblue;
+    color: #a66b7b;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 0;
+}
+
+.gallery 
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.gallery td 
+{
+    background-color: #fff5e8;
+    padding: 20px;
+    text-align: center;
+    width: 33.3%;
+}
+
+.gallery img 
+{
+    border: 8px solid white;
+}
+
+.decoration
+{
+	width: 100%;
+	border-collapse: collapse;
+	background-color: skyblue;
+}
+
+.decoration td
+{
+	text-align: center;
+	padding: 15px;
+	color: rosybrown;
+	font-size: 20px;
+}
+
+.tabs td:hover 
+{
+    opacity: 0.7;
+    cursor: pointer;
+}

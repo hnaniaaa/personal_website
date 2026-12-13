@@ -1,0 +1,148 @@
+body
+{
+	font-family: Arial;
+	margin: 0;
+}
+
+header
+{
+	margin-bottom: 0;
+}
+
+.tabs 
+{
+	border-collapse: separate;
+	border-spacing: 3px 0;
+	margin-bottom: 0;
+}
+
+.tabs td
+{
+	padding: 10px 18px;
+	border-radius: 12px 12px 0 0;
+	text-align: center;
+}
+
+.tabs td:nth-child(1)
+{
+	background-color: lightpink;
+}
+
+.tabs td:nth-child(2)
+{
+	background-color: lightyellow;
+}
+
+.tabs td:nth-child(3)
+{
+	background-color: paleturquoise;
+}
+
+.tabs td:nth-child(4)
+{
+	background-color: skyblue;
+}
+
+.tabs td:nth-child(5)
+{
+	background-color: plum;
+}
+
+.tabs a
+{
+	text-decoration: none;
+	color: #59434e;
+	font-size: 13px;
+	font-weight: bold;
+}
+
+h1
+{
+	background-color: plum;
+	color: rosybrown ;
+	text-align: center;
+	padding: 30px;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+.contact-title 
+{
+    background-color: #f6dce5;
+    color: #a66b7b;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 0;
+}
+
+.contact-intro 
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.contact-intro td 
+{
+    background-color: #fff5e8;
+    padding: 25px;
+    text-align: center;
+}
+
+.social 
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.social td 
+{
+    background-color: #fff5e8;
+    padding: 20px;
+    text-align: center;
+    width: 33.3%;
+}
+
+.social a 
+{
+    color: #a66b7b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-button 
+{
+    display: inline-block;
+    background-color: lightpink;
+    color: #59434e;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.contact-button:hover 
+{
+    background-color: plum;
+    color: white;
+}
+
+.decoration
+{
+	width: 100%;
+	border-collapse: collapse;
+	background-color: plum;
+}
+
+.decoration td
+{
+	text-align: center;
+	padding: 15px;
+	color: rosybrown;
+	font-size: 20px;
+}
+
+.tabs td:hover 
+{
+    opacity: 0.7;
+    cursor: pointer;
+}
